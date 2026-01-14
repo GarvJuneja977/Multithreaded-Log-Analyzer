@@ -1,0 +1,21 @@
+[2025-04-27 22:24:15] CRITICAL: File not found: config.json
+[2025-04-27 22:24:37] CRITICAL: Application started
+[2025-04-27 22:24:55] CRITICAL: High CPU usage detected
+[2025-04-27 22:25:05] CRITICAL: Memory allocation failed
+[2025-04-27 22:25:11] CRITICAL: File not found: config.json
+[2025-04-27 22:28:41] CRITICAL: System shutdown initiated
+[2025-04-27 22:28:51] CRITICAL: Low memory detected
+[2025-04-27 22:29:03] CRITICAL: System update available
+[2025-04-27 22:29:07] CRITICAL: System crash imminent
+[2025-04-27 22:29:13] CRITICAL: Memory allocation failed
+[2025-04-27 22:29:51] CRITICAL: System crash imminent
+[2025-04-27 22:30:03] CRITICAL: Backup completed successfully
+[2025-04-27 22:30:17] CRITICAL: Backup completed successfully
+[2025-04-27 22:30:23] CRITICAL: Failed to connect to database
+[2025-04-27 22:30:27] CRITICAL: High network latency detected
+[2025-04-27 22:30:29] CRITICAL: High CPU usage detected
+[2025-04-27 22:30:35] CRITICAL: System update available
+[2025-04-27 22:30:49] CRITICAL: High network latency detected
+[2025-04-27 22:30:51] CRITICAL: Backup completed successfully
+[2025-04-27 22:30:59] CRITICAL: Application started
+[2025-05-15 14:14:40] CRITICAL: System crash imminent
